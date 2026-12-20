@@ -7,6 +7,7 @@ be shared across workspaces or configured per workspace, and the saved theme is
 re-applied automatically when you change workspaces.
 Mostly "vibe-coded" using free versions of DeepSeek and Qwen in a single afternoon.
 
+![screenshot](./Screenshot_2026-12-20_20-10-48.png)
 ![screenshot](./Screenshot_2026-12-20_19-08-16.png)
 
 ## Features
