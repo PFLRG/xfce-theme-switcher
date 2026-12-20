@@ -1,6 +1,6 @@
 # xfce-theme-switcher
 
-Per-workspace light/dark theme switcher for XFCE (and i3). It switches GTK 2/3/4,
+Per-workspace light/dark theme switcher for XFCE (and XFCE plus i3). It switches GTK 2/3/4,
 XFWM decorations, icon themes, and cursor themes — and optionally Qt 5/6 via
 Kvantum — from a tray icon, a global hotkey, or the command line. Every layer can
 be shared across workspaces or configured per workspace, and the saved theme is
