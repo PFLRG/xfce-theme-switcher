@@ -5,6 +5,7 @@ XFWM decorations, icon themes, and cursor themes — and optionally Qt 5/6 via
 Kvantum — from a tray icon, a global hotkey, or the command line. Every layer can
 be shared across workspaces or configured per workspace, and the saved theme is
 re-applied automatically when you change workspaces.
+Mostly "vibe-coded" using free versions of DeepSeek and Qwen in a single afternoon.
 
 ![screenshot](./Screenshot_2026-12-20_19-08-16.png)
 
