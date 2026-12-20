@@ -6,7 +6,7 @@ Kvantum — from a tray icon, a global hotkey, or the command line. Every layer 
 be shared across workspaces or configured per workspace, and the saved theme is
 re-applied automatically when you change workspaces.
 
-![screenshot](docs/screenshot.png)
+![screenshot](./Screenshot_2026-12-20_19-08-16.png)
 
 ## Features
 
